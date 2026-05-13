@@ -1,0 +1,14 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,sans-serif;background:#7f1d1d;min-height:100vh;display:flex;align-items:center;justify-content:center}
+.app{background:#991b1b;border-radius:20px;padding:2.5rem 2rem;text-align:center;width:340px;color:#fef2f2}
+h1{font-size:1.4rem;letter-spacing:.15em;margin-bottom:1.5rem;opacity:.8}
+.tabs{display:flex;gap:.5rem;justify-content:center;margin-bottom:2rem}
+.tab{background:#7f1d1d;color:#fca5a5;border:none;border-radius:8px;padding:.4rem .9rem;cursor:pointer;font-size:.85rem}
+.tab.active{background:#fca5a5;color:#7f1d1d;font-weight:700}
+#display{font-size:5rem;font-variant-numeric:tabular-nums;font-weight:700;letter-spacing:.05em;margin-bottom:.5rem}
+#label{color:#fca5a5;margin-bottom:2rem;font-size:.95rem}
+.btns{display:flex;gap:.75rem;justify-content:center;margin-bottom:1.5rem}
+button{padding:.65rem 1.6rem;border:none;border-radius:10px;font-size:1rem;font-weight:700;cursor:pointer}
+#btnMain{background:#fca5a5;color:#7f1d1d}
+.btns button:last-child{background:#7f1d1d;color:#fca5a5;border:1px solid #991b1b}
+#rounds{color:#fca5a5;font-size:.85rem}

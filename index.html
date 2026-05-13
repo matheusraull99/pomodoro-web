@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pomodoro</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="app">
+  <h1>Pomodoro</h1>
+  <div class="tabs">
+    <button class="tab active" onclick="setMode('work',25)">Foco</button>
+    <button class="tab" onclick="setMode('short',5)">Pausa Curta</button>
+    <button class="tab" onclick="setMode('long',15)">Pausa Longa</button>
+  </div>
+  <div id="display">25:00</div>
+  <div id="label">Hora de focar! 🧠</div>
+  <div class="btns">
+    <button id="btnMain" onclick="toggle()">Iniciar</button>
+    <button onclick="reset()">Resetar</button>
+  </div>
+  <div id="rounds">Rodadas: <span id="roundN">0</span></div>
+</div>
+<script src="app.js"></script></body></html>
